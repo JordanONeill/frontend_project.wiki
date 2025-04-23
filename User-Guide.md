@@ -1,4 +1,4 @@
-#** Wellness Buddy - User Guide**
+# ** Wellness Buddy - User Guide**
 
 ## **Overview**
 The Wellness Buddy is an application designed to help you track your daily habits such as your water intake, exercise, sleep and sleep patterns and mood fluctuations. The app provides insights and analytics to allow users to improve their overall wellness and see their current standings.
